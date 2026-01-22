@@ -1,0 +1,7 @@
+version: '3'
+services:
+  flutter_build:
+    build: .
+    volumes:
+      - .:/app
+    command: flutter build apk --debug
